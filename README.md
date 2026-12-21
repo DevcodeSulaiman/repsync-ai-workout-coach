@@ -117,8 +117,8 @@ flowchart TD
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/DevcodeSulaiman/ai-fitness-coach.git
-cd ai-fitness-coach
+git clone https://github.com/DevcodeSulaiman/repsync-ai-workout-coach.git
+cd repsync-ai-workout-coach
 ```
 
 ### 2. Initialize Config & Database
@@ -344,7 +344,7 @@ erDiagram
 ## Project Structure
 
 ```text
-ai-fitness-coach/
+repsync-ai-workout-coach/
 ├── .github/
 │   └── workflows/
 │       └── ci.yml                    # GitHub Actions CLI smoke tests (Python 3.12, 3.13)
