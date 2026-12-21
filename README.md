@@ -1,4 +1,4 @@
-# AI Fitness Coach
+# RepSync: AI workout coach
 
 [![Python](https://img.shields.io/badge/Python-3.12%20%7C%203.13-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Database](https://img.shields.io/badge/Database-SQLite-003B57?logo=sqlite&logoColor=white)](https://www.sqlite.org/)
@@ -8,7 +8,7 @@
 
 **A local-first, zero-dependency Python fitness coach CLI that pairs with Claude Code and WhatsApp for natural-language workout, nutrition, sleep, and progressive overload tracking.**
 
-AI Fitness Coach turns your own machine—or a low-cost cloud VM—into a private fitness tracking backend. It stores every meal, weigh-in, sleep entry, workout session, and lift in a single local SQLite database, while providing smart workout suggestions, weekly catch-up plans, and automated reminders. It is built for developers and fitness enthusiasts who want full ownership of their health data without paid SaaS subscriptions or bloated dependencies.
+RepSync turns your own machine—or a low-cost cloud VM—into a private fitness tracking backend. It stores every meal, weigh-in, sleep entry, workout session, and lift in a single local SQLite database, while providing smart workout suggestions, weekly catch-up plans, and automated reminders. It is built for developers and fitness enthusiasts who want full ownership of their health data without paid SaaS subscriptions or bloated dependencies.
 
 > **Core Capability:** Run it standalone as a pure Python CLI with **zero third-party pip packages**, or connect it to Claude Code + a WhatsApp channel plugin to log meals from photos, ask for equipment-aware workouts, and receive scheduled check-ins.
 
