@@ -172,7 +172,7 @@ For full WhatsApp integration, scheduled reminders, and cloud hosting (e.g., AWS
 
 ## Demo and Screenshots
 
-The screenshots below are real WhatsApp conversations captured from the repository's `assets/demo/` folder demonstrating the AI Fitness Coach agent workflow (powered by the CLI backend and a linked WhatsApp chat).
+The screenshots below are real WhatsApp conversations captured from the repository's `assets/demo/` folder demonstrating the RepSync: AI workout coach agent workflow (powered by the CLI backend and a linked WhatsApp chat).
 
 > **Note:** Filenames below are referenced exactly as stored in `assets/demo/`. See [Limitations and Known Issues](#limitations-and-known-issues) regarding a few mismatched filenames vs. image contents.
 
@@ -504,7 +504,7 @@ No model-accuracy benchmarks or runtime latency claims are made—this is a rule
 ## FAQ
 
 <details>
-<summary><strong>1. Do I need Claude Code or WhatsApp to use AI Fitness Coach?</strong></summary>
+<summary><strong>1. Do I need Claude Code or WhatsApp to use RepSync: AI workout coach?</strong></summary>
 
 No. The core CLI (`src/fitness-cli.py`) and database layer (`src/db_manager.py`) work completely standalone with Python's standard library. Claude Code and the WhatsApp channel plugin are only needed if you want conversational logging, photo estimation, and automated WhatsApp reminders.
 </details>
